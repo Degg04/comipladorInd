@@ -1,0 +1,5 @@
+maquina Banda iniciar;
+maquina Empacadora iniciar;
+sensor presion = 50;
+si presion < 20 entonces detener Banda;
+proceso Empaque iniciar;

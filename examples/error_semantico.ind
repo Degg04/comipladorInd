@@ -1,0 +1,2 @@
+sensor temperatura = 120;
+si temperatura > 100 entonces detener Motor;
